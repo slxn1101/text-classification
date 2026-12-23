@@ -1,0 +1,455 @@
+{
+  "best_model": "baseline_lr",
+  "models": {
+    "baseline_lr": {
+      "model": "baseline_lr",
+      "total_errors": 2615,
+      "error_rate": 0.1046,
+      "false_positives": 1284,
+      "false_negatives": 1331,
+      "high_confidence_errors": 229,
+      "mean_token_length_correct": 119.82,
+      "mean_token_length_wrong": 122.79,
+      "negation_reviews": 21814,
+      "error_rate_with_negation": 0.1049,
+      "error_rate_without_negation": 0.1023,
+      "errors_with_negation_fraction": 0.8753,
+      "top_cases": [
+        {
+          "row_id": 17761,
+          "label": 0,
+          "pred": 1,
+          "prob": 0.9969,
+          "confidence": 0.9969,
+          "token_length": 42,
+          "has_negation": false,
+          "text": "This film has the language, the style and the attitude down ... plus greats rides from Occy (a world champ) and the great Jerry Lopez. John Philbin as Turtle has the surf pidgin down, and the surfing scenes are still the best ever. A true classic that can be seen many times. Nia Peeples is a babe, and Laird Hamilton shows the early stuff that has made him th..."
+        },
+        {
+          "row_id": 645,
+          "label": 1,
+          "pred": 0,
+          "prob": 0.0037,
+          "confidence": 0.9963,
+          "token_length": 181,
+          "has_negation": true,
+          "text": "Haggard: The Movie is the real life story of Ryan Dunn, and his girlfriend who cheated on him, also with the help from his two friend, 1. A skate boarder who lives for nothing, and, 2. A trying-to-be funny scientist (which doesn't really work) played by Bam Margera and Brandom Dicamillo.<br /><br />The film Haggard The Movie also has a lot of the characters ..."
+        },
+        {
+          "row_id": 4493,
+          "label": 1,
+          "pred": 0,
+          "prob": 0.0041,
+          "confidence": 0.9959,
+          "token_length": 175,
+          "has_negation": true,
+          "text": "**SPOILERS AHEAD**<br /><br />It is really unfortunate that a movie so well produced turns out to be<br /><br />such a disappointment. I thought this was full of (silly) clichés and<br /><br />that it basically tried to hard. <br /><br />To the (American) guys out there: how many of you spend your<br /><br />time jumping on your girlfriend's bed and making m..."
+        },
+        {
+          "row_id": 10904,
+          "label": 1,
+          "pred": 0,
+          "prob": 0.0072,
+          "confidence": 0.9928,
+          "token_length": 15,
+          "has_negation": true,
+          "text": "It's not Citizen Kane, but it does deliver. Cleavage, and lots of it.<br /><br />Badly acted and directed, poorly scripted. Who cares? I didn't watch it for the dialog."
+        },
+        {
+          "row_id": 1567,
+          "label": 1,
+          "pred": 0,
+          "prob": 0.0076,
+          "confidence": 0.9924,
+          "token_length": 60,
+          "has_negation": true,
+          "text": "Simon Wests pg-13 thriller about a babysitter who gets disturbing prank calls while sitting at a mansion is neither original nor exciting enough to be called a good film. Although there are some elements of suspense, good eye candy and decent characters, the film is just another I know what you did last summer, as it falls short of being taken seriously. The..."
+        },
+        {
+          "row_id": 15003,
+          "label": 0,
+          "pred": 1,
+          "prob": 0.9905,
+          "confidence": 0.9905,
+          "token_length": 29,
+          "has_negation": false,
+          "text": "Well, I must say, I initially found this short to be quite average, but having watched it nearly 5 times since (its constantly shown on IFC), I've developed an enjoyment of the simple plot elements and reality of the situations presented. Sofia Coppola contributes a solid addition to the category."
+        },
+        {
+          "row_id": 20744,
+          "label": 0,
+          "pred": 1,
+          "prob": 0.9888,
+          "confidence": 0.9888,
+          "token_length": 245,
+          "has_negation": true,
+          "text": "Mickey Rourke hunts Diane Lane in Elmore Leonard's Killshot It is not like Mickey Rourke ever really disappeared. He has had a steady string of appearances before he burst back on the scene. He was memorable in: Domino, Sin City, Man on Fire, Once Upon a Time in Mexico, and Get Carter. But in his powerful dramatic performance in The Wrestler (2008), we see a..."
+        },
+        {
+          "row_id": 14336,
+          "label": 0,
+          "pred": 1,
+          "prob": 0.9878,
+          "confidence": 0.9878,
+          "token_length": 229,
+          "has_negation": true,
+          "text": "Based on the comments made so far, everyone seems to either hate this movie or love it. I think it would be fair to point out that although this is not a GREAT movie, it has its interesting moments. For one thing, it was filmed on location in Colorado (was it Breckinridge or Telluride? I can't remember, but it is in the credits). The location is absolutely s..."
+        },
+        {
+          "row_id": 18103,
+          "label": 0,
+          "pred": 1,
+          "prob": 0.9872,
+          "confidence": 0.9872,
+          "token_length": 141,
+          "has_negation": true,
+          "text": "I went to see this 3 nights ago here in Cork, Ireland. It was the world premiere of it, in the tiny cinema in the Triskel Arts Centre as part of the Cork Film Festival.<br /><br />I found \"Strange Fruit\" to be an excellent movie. It is a bit rough around the edges, but for a low-budget movie that is to be expected! In general the acting (particularly from th..."
+        },
+        {
+          "row_id": 17892,
+          "label": 0,
+          "pred": 1,
+          "prob": 0.9867,
+          "confidence": 0.9867,
+          "token_length": 95,
+          "has_negation": false,
+          "text": "Another direct to video movie from Disney, that is essentially perfect for the kids. The problem with Kronk's New Groove I find is that everything that made the first movie a fun great ride is replaced with a more sad and sombre film. In this movie, Kronk learns a great deal of lessons at many others' expenses. It takes away much time that could be spent at ..."
+        }
+      ]
+    },
+    "textcnn": {
+      "model": "textcnn",
+      "total_errors": 3271,
+      "error_rate": 0.1308,
+      "false_positives": 1543,
+      "false_negatives": 1728,
+      "high_confidence_errors": 1381,
+      "mean_token_length_correct": 119.19,
+      "mean_token_length_wrong": 126.33,
+      "negation_reviews": 21814,
+      "error_rate_with_negation": 0.1317,
+      "error_rate_without_negation": 0.1249,
+      "errors_with_negation_fraction": 0.8783,
+      "top_cases": [
+        {
+          "row_id": 7542,
+          "label": 1,
+          "pred": 0,
+          "prob": 0.0,
+          "confidence": 1.0,
+          "token_length": 45,
+          "has_negation": true,
+          "text": "If you're looking for a not-so-serious mob movie, with a female as the lead, you're in the right place. Pfieffer has acted much better than this. You can see she has matured beyond this picture.<br /><br />When I first picked this movie up, I expected Pfeiffer was poorly miscast, however, she plays her mob wife role to the hilt. Not a bad performance from Ba..."
+        },
+        {
+          "row_id": 10904,
+          "label": 1,
+          "pred": 0,
+          "prob": 0.0,
+          "confidence": 1.0,
+          "token_length": 15,
+          "has_negation": true,
+          "text": "It's not Citizen Kane, but it does deliver. Cleavage, and lots of it.<br /><br />Badly acted and directed, poorly scripted. Who cares? I didn't watch it for the dialog."
+        },
+        {
+          "row_id": 17761,
+          "label": 0,
+          "pred": 1,
+          "prob": 1.0,
+          "confidence": 1.0,
+          "token_length": 42,
+          "has_negation": false,
+          "text": "This film has the language, the style and the attitude down ... plus greats rides from Occy (a world champ) and the great Jerry Lopez. John Philbin as Turtle has the surf pidgin down, and the surfing scenes are still the best ever. A true classic that can be seen many times. Nia Peeples is a babe, and Laird Hamilton shows the early stuff that has made him th..."
+        },
+        {
+          "row_id": 7770,
+          "label": 1,
+          "pred": 0,
+          "prob": 0.0,
+          "confidence": 1.0,
+          "token_length": 64,
+          "has_negation": true,
+          "text": "Right, here we go, you have probably read in previous reviews on this film that it is awful, badly acted, avoid at all costs. Well i suppose in some ways this is true, it is fair to say that you couldn't write a spoiler in this comment as there is no plot to spoil. However, there is a fine line between plain awful and absolutely hilarious and believe me this..."
+        },
+        {
+          "row_id": 15003,
+          "label": 0,
+          "pred": 1,
+          "prob": 1.0,
+          "confidence": 1.0,
+          "token_length": 29,
+          "has_negation": false,
+          "text": "Well, I must say, I initially found this short to be quite average, but having watched it nearly 5 times since (its constantly shown on IFC), I've developed an enjoyment of the simple plot elements and reality of the situations presented. Sofia Coppola contributes a solid addition to the category."
+        },
+        {
+          "row_id": 20718,
+          "label": 0,
+          "pred": 1,
+          "prob": 1.0,
+          "confidence": 1.0,
+          "token_length": 47,
+          "has_negation": true,
+          "text": "Scarier than any horror movie ever made because you're in controlled of this blood fest which make it more scarier than watching other people doing it on the big screen or on your television screen. This game got two CDs which make the game much more entertaining.<br /><br />Each cd contains a different character with a complete different story line which ma..."
+        },
+        {
+          "row_id": 6078,
+          "label": 1,
+          "pred": 0,
+          "prob": 0.0,
+          "confidence": 1.0,
+          "token_length": 24,
+          "has_negation": false,
+          "text": "It's unbelievable but the fourth is better than the second and the third. After the third that was awful, it's incredible how they could have an unexpected sequel with new ideas. Chuck is the same nasty doll of the previous movies. Interesting the final that lets know that a fifth can be done...."
+        },
+        {
+          "row_id": 12320,
+          "label": 1,
+          "pred": 0,
+          "prob": 0.0,
+          "confidence": 1.0,
+          "token_length": 72,
+          "has_negation": true,
+          "text": "Okay, I'll admit that if I didn't have kids, I never would have seen this film and would never see it. But, considering all the rotten kids movies I have seen (such as SPY KIDS 2 or BABE: PIG IN THE CITY), this is a significant improvement. And, it had enough in it that I wasn't totally bored out of my skull or contemplated suicide (something I did repeatedl..."
+        },
+        {
+          "row_id": 17521,
+          "label": 0,
+          "pred": 1,
+          "prob": 1.0,
+          "confidence": 1.0,
+          "token_length": 23,
+          "has_negation": true,
+          "text": "This is, without a doubt, the most hilarious movie I've ever seen. Seriously, if the makers of this movie are ever discovered, they'll put guys like Jim Carrey out of a job. Rent \"Jack-O\" tonight! Believe me, you won't regret it!"
+        },
+        {
+          "row_id": 16671,
+          "label": 0,
+          "pred": 1,
+          "prob": 1.0,
+          "confidence": 1.0,
+          "token_length": 71,
+          "has_negation": false,
+          "text": "One of a few movies filmed at Coronado High School in Scottsdale, AZ in the late 80's as well as Just One of the Guys, Bill and Ted's Excellent Adventure and Just Perfect (which was a segmented movie played during the Mickey Mouse Club.) Movie is definitely for kids as the previous comments have it pretty right on. <br /><br />Coronado has gone through an ov..."
+        }
+      ]
+    },
+    "bilstm": {
+      "model": "bilstm",
+      "total_errors": 3622,
+      "error_rate": 0.1449,
+      "false_positives": 1283,
+      "false_negatives": 2339,
+      "high_confidence_errors": 618,
+      "mean_token_length_correct": 118.61,
+      "mean_token_length_wrong": 129.08,
+      "negation_reviews": 21814,
+      "error_rate_with_negation": 0.1467,
+      "error_rate_without_negation": 0.1321,
+      "errors_with_negation_fraction": 0.8838,
+      "top_cases": [
+        {
+          "row_id": 15003,
+          "label": 0,
+          "pred": 1,
+          "prob": 0.9979,
+          "confidence": 0.9979,
+          "token_length": 29,
+          "has_negation": false,
+          "text": "Well, I must say, I initially found this short to be quite average, but having watched it nearly 5 times since (its constantly shown on IFC), I've developed an enjoyment of the simple plot elements and reality of the situations presented. Sofia Coppola contributes a solid addition to the category."
+        },
+        {
+          "row_id": 17761,
+          "label": 0,
+          "pred": 1,
+          "prob": 0.9974,
+          "confidence": 0.9974,
+          "token_length": 42,
+          "has_negation": false,
+          "text": "This film has the language, the style and the attitude down ... plus greats rides from Occy (a world champ) and the great Jerry Lopez. John Philbin as Turtle has the surf pidgin down, and the surfing scenes are still the best ever. A true classic that can be seen many times. Nia Peeples is a babe, and Laird Hamilton shows the early stuff that has made him th..."
+        },
+        {
+          "row_id": 18557,
+          "label": 0,
+          "pred": 1,
+          "prob": 0.9973,
+          "confidence": 0.9973,
+          "token_length": 30,
+          "has_negation": true,
+          "text": "This is definitely one of the best Kung fu movies in the history of Cinema. The screenplay is really well done (which is not often the case for this type of movies) and you can see that Chuck (in one of his first role)is a great actor. The final fight with the sherif deputy in the bullring is a masterpiece!"
+        },
+        {
+          "row_id": 14867,
+          "label": 0,
+          "pred": 1,
+          "prob": 0.996,
+          "confidence": 0.996,
+          "token_length": 38,
+          "has_negation": true,
+          "text": "This movie was pure genius. John Waters is brilliant. It is hilarious and I am not sick of it even after seeing it about 20 times since I bought it a few months ago. The acting is great, although Ricki Lake could have been better. And Johnny Depp is magnificent. He is such a beautiful man and a very talented actor. And seeing most of Johnny's movies, this is..."
+        },
+        {
+          "row_id": 21774,
+          "label": 0,
+          "pred": 1,
+          "prob": 0.996,
+          "confidence": 0.996,
+          "token_length": 34,
+          "has_negation": true,
+          "text": "This has to be one of, if not THE greatest Mob/Crime films of all time. Every thing about this movie is great, the acting in this film is of true quality; Master P's acting skills make you actually believe he is Italian! The cinematography is excellent too, probably the best ever. This movie was great; and I have the brain capacity of an earth worm."
+        },
+        {
+          "row_id": 19558,
+          "label": 0,
+          "pred": 1,
+          "prob": 0.996,
+          "confidence": 0.996,
+          "token_length": 58,
+          "has_negation": true,
+          "text": "This was a very nice concert by the one and only MJ. The choreography was excellent and the costumes were decent. The vocals were okay. i have to admit that his vocals were crap on Human Nature and Billie Jean. You couldn't hear him half the time. The other songs make up for the singing. The Highlights of the show are: Jam Smooth Criminal I Just Can't Stop L..."
+        },
+        {
+          "row_id": 6078,
+          "label": 1,
+          "pred": 0,
+          "prob": 0.0042,
+          "confidence": 0.9958,
+          "token_length": 24,
+          "has_negation": false,
+          "text": "It's unbelievable but the fourth is better than the second and the third. After the third that was awful, it's incredible how they could have an unexpected sequel with new ideas. Chuck is the same nasty doll of the previous movies. Interesting the final that lets know that a fifth can be done...."
+        },
+        {
+          "row_id": 10904,
+          "label": 1,
+          "pred": 0,
+          "prob": 0.005,
+          "confidence": 0.995,
+          "token_length": 15,
+          "has_negation": true,
+          "text": "It's not Citizen Kane, but it does deliver. Cleavage, and lots of it.<br /><br />Badly acted and directed, poorly scripted. Who cares? I didn't watch it for the dialog."
+        },
+        {
+          "row_id": 12320,
+          "label": 1,
+          "pred": 0,
+          "prob": 0.0051,
+          "confidence": 0.9949,
+          "token_length": 72,
+          "has_negation": true,
+          "text": "Okay, I'll admit that if I didn't have kids, I never would have seen this film and would never see it. But, considering all the rotten kids movies I have seen (such as SPY KIDS 2 or BABE: PIG IN THE CITY), this is a significant improvement. And, it had enough in it that I wasn't totally bored out of my skull or contemplated suicide (something I did repeatedl..."
+        },
+        {
+          "row_id": 23967,
+          "label": 0,
+          "pred": 1,
+          "prob": 0.9945,
+          "confidence": 0.9945,
+          "token_length": 85,
+          "has_negation": false,
+          "text": "The cast of \"All That\" returns for good humor in the \"Good Burger\" a place similar to an old fashioned fast food restaurant. The comedy is terrific, the fun is non-stop, and though cliché, is a passer for kid and family comedy.<br /><br />A movie for all ages, this movie is meant to enjoy, laugh, and pretty much a lazy movie for a rainy day, as that's what I..."
+        }
+      ]
+    }
+  },
+  "top_error_cases": [
+    {
+      "row_id": 17761,
+      "label": 0,
+      "pred": 1,
+      "prob": 0.9969,
+      "confidence": 0.9969,
+      "token_length": 42,
+      "has_negation": false,
+      "text": "This film has the language, the style and the attitude down ... plus greats rides from Occy (a world champ) and the great Jerry Lopez. John Philbin as Turtle has the surf pidgin down, and the surfing scenes are still the best ever. A true classic that can be seen many times. Nia Peeples is a babe, and Laird Hamilton shows the early stuff that has made him th..."
+    },
+    {
+      "row_id": 645,
+      "label": 1,
+      "pred": 0,
+      "prob": 0.0037,
+      "confidence": 0.9963,
+      "token_length": 181,
+      "has_negation": true,
+      "text": "Haggard: The Movie is the real life story of Ryan Dunn, and his girlfriend who cheated on him, also with the help from his two friend, 1. A skate boarder who lives for nothing, and, 2. A trying-to-be funny scientist (which doesn't really work) played by Bam Margera and Brandom Dicamillo.<br /><br />The film Haggard The Movie also has a lot of the characters ..."
+    },
+    {
+      "row_id": 4493,
+      "label": 1,
+      "pred": 0,
+      "prob": 0.0041,
+      "confidence": 0.9959,
+      "token_length": 175,
+      "has_negation": true,
+      "text": "**SPOILERS AHEAD**<br /><br />It is really unfortunate that a movie so well produced turns out to be<br /><br />such a disappointment. I thought this was full of (silly) clichés and<br /><br />that it basically tried to hard. <br /><br />To the (American) guys out there: how many of you spend your<br /><br />time jumping on your girlfriend's bed and making m..."
+    },
+    {
+      "row_id": 10904,
+      "label": 1,
+      "pred": 0,
+      "prob": 0.0072,
+      "confidence": 0.9928,
+      "token_length": 15,
+      "has_negation": true,
+      "text": "It's not Citizen Kane, but it does deliver. Cleavage, and lots of it.<br /><br />Badly acted and directed, poorly scripted. Who cares? I didn't watch it for the dialog."
+    },
+    {
+      "row_id": 1567,
+      "label": 1,
+      "pred": 0,
+      "prob": 0.0076,
+      "confidence": 0.9924,
+      "token_length": 60,
+      "has_negation": true,
+      "text": "Simon Wests pg-13 thriller about a babysitter who gets disturbing prank calls while sitting at a mansion is neither original nor exciting enough to be called a good film. Although there are some elements of suspense, good eye candy and decent characters, the film is just another I know what you did last summer, as it falls short of being taken seriously. The..."
+    },
+    {
+      "row_id": 15003,
+      "label": 0,
+      "pred": 1,
+      "prob": 0.9905,
+      "confidence": 0.9905,
+      "token_length": 29,
+      "has_negation": false,
+      "text": "Well, I must say, I initially found this short to be quite average, but having watched it nearly 5 times since (its constantly shown on IFC), I've developed an enjoyment of the simple plot elements and reality of the situations presented. Sofia Coppola contributes a solid addition to the category."
+    },
+    {
+      "row_id": 20744,
+      "label": 0,
+      "pred": 1,
+      "prob": 0.9888,
+      "confidence": 0.9888,
+      "token_length": 245,
+      "has_negation": true,
+      "text": "Mickey Rourke hunts Diane Lane in Elmore Leonard's Killshot It is not like Mickey Rourke ever really disappeared. He has had a steady string of appearances before he burst back on the scene. He was memorable in: Domino, Sin City, Man on Fire, Once Upon a Time in Mexico, and Get Carter. But in his powerful dramatic performance in The Wrestler (2008), we see a..."
+    },
+    {
+      "row_id": 14336,
+      "label": 0,
+      "pred": 1,
+      "prob": 0.9878,
+      "confidence": 0.9878,
+      "token_length": 229,
+      "has_negation": true,
+      "text": "Based on the comments made so far, everyone seems to either hate this movie or love it. I think it would be fair to point out that although this is not a GREAT movie, it has its interesting moments. For one thing, it was filmed on location in Colorado (was it Breckinridge or Telluride? I can't remember, but it is in the credits). The location is absolutely s..."
+    },
+    {
+      "row_id": 18103,
+      "label": 0,
+      "pred": 1,
+      "prob": 0.9872,
+      "confidence": 0.9872,
+      "token_length": 141,
+      "has_negation": true,
+      "text": "I went to see this 3 nights ago here in Cork, Ireland. It was the world premiere of it, in the tiny cinema in the Triskel Arts Centre as part of the Cork Film Festival.<br /><br />I found \"Strange Fruit\" to be an excellent movie. It is a bit rough around the edges, but for a low-budget movie that is to be expected! In general the acting (particularly from th..."
+    },
+    {
+      "row_id": 17892,
+      "label": 0,
+      "pred": 1,
+      "prob": 0.9867,
+      "confidence": 0.9867,
+      "token_length": 95,
+      "has_negation": false,
+      "text": "Another direct to video movie from Disney, that is essentially perfect for the kids. The problem with Kronk's New Groove I find is that everything that made the first movie a fun great ride is replaced with a more sad and sombre film. In this movie, Kronk learns a great deal of lessons at many others' expenses. It takes away much time that could be spent at ..."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+2026-12-22 10:02:27,698 | INFO | Loading IMDB dataset from D:\综合课程设计\text-classification\data\raw
+2026-12-22 10:02:27,698 | INFO | Downloading IMDB archive from https://ai.stanford.edu/~amaas/data/sentiment/aclImdb_v1.tar.gz
+2026-12-22 10:03:56,573 | INFO | Downloaded 80.2 MB
+2026-12-22 10:03:56,577 | INFO | Extracting IMDB archive
+2026-12-22 10:39:57,091 | INFO | Loading IMDB dataset from D:\综合课程设计\text-classification\data\raw
+2026-12-22 10:44:03,198 | INFO | Dataset loaded: train=25000, test=25000 (246.1s)
+2026-12-22 10:44:03,233 | INFO | Preprocessing training set (22500 reviews)
+2026-12-22 10:44:08,050 | INFO | Preprocessing validation set (2500 reviews)
+2026-12-22 10:44:08,479 | INFO | Preprocessing test set (25000 reviews)
+2026-12-22 10:44:15,933 | INFO | Data overview saved. Total time: 258.8s

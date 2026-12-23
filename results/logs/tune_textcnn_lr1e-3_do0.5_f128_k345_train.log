@@ -1,0 +1,20 @@
+2026-12-22 11:33:07,967 | INFO | Vocabulary size: 32459 (built from training split only)
+2026-12-22 11:33:13,008 | INFO | Experiment=tune_textcnn_lr1e-3_do0.5_f128_k345 | model=textcnn | device=cuda | params=4352129 | epochs=10 | batch=64 | lr=0.001
+2026-12-22 11:33:13,009 | INFO | Model config: {'lr': 0.001, 'dropout': 0.5, 'num_filters': 128, 'kernel_sizes': [3, 4, 5]}
+2026-12-22 11:33:17,110 | INFO | Epoch 01 | lr=0.001 | train_loss=0.5774 acc=0.6888 | val_loss=0.4509 acc=0.7712 f1=0.7660 auc=0.8958 | 4.1s
+2026-12-22 11:33:17,135 | INFO | Saved best checkpoint at epoch 1 (val_macro_f1=0.7660)
+2026-12-22 11:33:20,578 | INFO | Epoch 02 | lr=0.001 | train_loss=0.4208 acc=0.8053 | val_loss=0.3783 acc=0.8372 f1=0.8369 auc=0.9181 | 3.4s
+2026-12-22 11:33:20,607 | INFO | Saved best checkpoint at epoch 2 (val_macro_f1=0.8369)
+2026-12-22 11:33:24,137 | INFO | Epoch 03 | lr=0.001 | train_loss=0.3452 acc=0.8490 | val_loss=0.3440 acc=0.8556 f1=0.8556 auc=0.9285 | 3.5s
+2026-12-22 11:33:24,159 | INFO | Saved best checkpoint at epoch 3 (val_macro_f1=0.8556)
+2026-12-22 11:33:27,607 | INFO | Epoch 04 | lr=0.001 | train_loss=0.2923 acc=0.8771 | val_loss=0.3661 acc=0.8372 f1=0.8364 auc=0.9339 | 3.5s
+2026-12-22 11:33:31,061 | INFO | Epoch 05 | lr=0.001 | train_loss=0.2571 acc=0.8950 | val_loss=0.3339 acc=0.8624 f1=0.8623 auc=0.9367 | 3.5s
+2026-12-22 11:33:31,090 | INFO | Saved best checkpoint at epoch 5 (val_macro_f1=0.8623)
+2026-12-22 11:33:34,511 | INFO | Epoch 06 | lr=0.001 | train_loss=0.2135 acc=0.9134 | val_loss=0.3419 acc=0.8660 f1=0.8660 auc=0.9389 | 3.4s
+2026-12-22 11:33:34,531 | INFO | Saved best checkpoint at epoch 6 (val_macro_f1=0.8660)
+2026-12-22 11:33:38,008 | INFO | Epoch 07 | lr=0.001 | train_loss=0.1791 acc=0.9315 | val_loss=0.3619 acc=0.8692 f1=0.8691 auc=0.9399 | 3.5s
+2026-12-22 11:33:38,036 | INFO | Saved best checkpoint at epoch 7 (val_macro_f1=0.8691)
+2026-12-22 11:33:41,516 | INFO | Epoch 08 | lr=0.001 | train_loss=0.1511 acc=0.9392 | val_loss=0.3783 acc=0.8668 f1=0.8668 auc=0.9401 | 3.5s
+2026-12-22 11:33:44,966 | INFO | Epoch 09 | lr=0.0005 | train_loss=0.1201 acc=0.9547 | val_loss=0.4189 acc=0.8644 f1=0.8644 auc=0.9383 | 3.4s
+2026-12-22 11:33:44,966 | INFO | Early stopping after 2 stale epochs
+2026-12-22 11:33:44,970 | INFO | Finished tune_textcnn_lr1e-3_do0.5_f128_k345: best_epoch=7 val_acc=0.8692 val_macro_f1=0.8691 val_auc=0.9399 total=32.0s

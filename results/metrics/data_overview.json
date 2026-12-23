@@ -1,0 +1,96 @@
+{
+  "dataset": "IMDB",
+  "source": "https://ai.stanford.edu/~amaas/data/sentiment/aclImdb_v1.tar.gz",
+  "seed": 42,
+  "val_ratio": 0.1,
+  "split_note": "Official 25,000 training reviews stratified into train/validation; official 25,000 test reviews held out for final evaluation only.",
+  "splits": {
+    "train": {
+      "name": "train",
+      "samples": 22500,
+      "positive": 11250,
+      "negative": 11250,
+      "positive_ratio": 0.5
+    },
+    "validation": {
+      "name": "validation",
+      "samples": 2500,
+      "positive": 1250,
+      "negative": 1250,
+      "positive_ratio": 0.5
+    },
+    "test": {
+      "name": "test",
+      "samples": 25000,
+      "positive": 12500,
+      "negative": 12500,
+      "positive_ratio": 0.5
+    }
+  },
+  "token_statistics": {
+    "train": {
+      "mean": 122.78,
+      "median": 91.0,
+      "p95": 317.0,
+      "max": 939,
+      "min": 4
+    },
+    "val": {
+      "mean": 124.39,
+      "median": 91.0,
+      "p95": 327.0,
+      "max": 1437,
+      "min": 9
+    },
+    "test": {
+      "mean": 120.13,
+      "median": 90.0,
+      "p95": 310.0,
+      "max": 1175,
+      "min": 3
+    }
+  },
+  "preprocessing": {
+    "html_removed": true,
+    "url_removed": true,
+    "lowercase": true,
+    "tokenizer": "regular expression English word tokenizer",
+    "stopwords": "NLTK English stopwords, negations preserved",
+    "stemming": "NLTK PorterStemmer",
+    "negations_preserved": [
+      "ain't",
+      "aren't",
+      "can't",
+      "cannot",
+      "couldn't",
+      "didn't",
+      "doesn't",
+      "don't",
+      "hadn't",
+      "hasn't",
+      "haven't",
+      "isn't",
+      "mightn't",
+      "mustn't",
+      "needn't",
+      "neither",
+      "never",
+      "no",
+      "nobody",
+      "none",
+      "nor",
+      "not",
+      "nothing",
+      "nowhere",
+      "shan't",
+      "shouldn't",
+      "wasn't",
+      "weren't",
+      "won't",
+      "wouldn't"
+    ],
+    "vocabulary_source": "training split only"
+  },
+  "vocab_size_unique_train": 53689,
+  "preprocessing_seconds": 258.43
+}

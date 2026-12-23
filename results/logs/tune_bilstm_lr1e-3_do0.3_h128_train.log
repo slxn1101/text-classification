@@ -1,0 +1,11 @@
+2026-12-22 11:34:58,732 | INFO | Vocabulary size: 32459 (built from training split only)
+2026-12-22 11:35:00,123 | INFO | Experiment=tune_bilstm_lr1e-3_do0.3_h128 | model=bilstm | device=cuda | params=4419457 | epochs=10 | batch=64 | lr=0.001
+2026-12-22 11:35:00,123 | INFO | Model config: {'lr': 0.001, 'dropout': 0.3, 'hidden_dim': 128, 'num_layers': 1}
+2026-12-22 11:35:25,481 | INFO | Epoch 01 | lr=0.001 | train_loss=0.4553 acc=0.7812 | val_loss=0.3811 acc=0.8372 f1=0.8368 auc=0.9146 | 25.4s
+2026-12-22 11:35:25,509 | INFO | Saved best checkpoint at epoch 1 (val_macro_f1=0.8368)
+2026-12-22 11:35:50,585 | INFO | Epoch 02 | lr=0.001 | train_loss=0.2828 acc=0.8853 | val_loss=0.3485 acc=0.8540 f1=0.8539 auc=0.9280 | 25.1s
+2026-12-22 11:35:50,605 | INFO | Saved best checkpoint at epoch 2 (val_macro_f1=0.8539)
+2026-12-22 11:36:15,383 | INFO | Epoch 03 | lr=0.001 | train_loss=0.1999 acc=0.9216 | val_loss=0.3560 acc=0.8504 f1=0.8504 auc=0.9314 | 24.8s
+2026-12-22 11:36:40,313 | INFO | Epoch 04 | lr=0.0005 | train_loss=0.1360 acc=0.9499 | val_loss=0.3883 acc=0.8520 f1=0.8520 auc=0.9352 | 24.9s
+2026-12-22 11:36:40,313 | INFO | Early stopping after 2 stale epochs
+2026-12-22 11:36:40,313 | INFO | Finished tune_bilstm_lr1e-3_do0.3_h128: best_epoch=2 val_acc=0.8540 val_macro_f1=0.8539 val_auc=0.9280 total=100.2s

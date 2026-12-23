@@ -1,0 +1,21 @@
+2026-12-22 11:48:55,590 | INFO | Vocabulary size: 32459 (built from training split only)
+2026-12-22 11:49:00,412 | INFO | Experiment=textcnn | model=textcnn | device=cuda | params=4270553 | epochs=10 | batch=64 | lr=0.001
+2026-12-22 11:49:00,413 | INFO | Model config: {'lr': 0.001, 'dropout': 0.3, 'num_filters': 100, 'kernel_sizes': [2, 3, 4]}
+2026-12-22 11:49:04,926 | INFO | Epoch 01 | lr=0.001 | train_loss=0.5181 acc=0.7318 | val_loss=0.4008 acc=0.8180 f1=0.8168 auc=0.9087 | 4.5s
+2026-12-22 11:49:04,947 | INFO | Saved best checkpoint at epoch 1 (val_macro_f1=0.8168)
+2026-12-22 11:49:08,167 | INFO | Epoch 02 | lr=0.001 | train_loss=0.3669 acc=0.8352 | val_loss=0.3484 acc=0.8476 f1=0.8475 auc=0.9272 | 3.2s
+2026-12-22 11:49:08,196 | INFO | Saved best checkpoint at epoch 2 (val_macro_f1=0.8475)
+2026-12-22 11:49:11,363 | INFO | Epoch 03 | lr=0.001 | train_loss=0.3013 acc=0.8692 | val_loss=0.3376 acc=0.8496 f1=0.8495 auc=0.9339 | 3.2s
+2026-12-22 11:49:11,383 | INFO | Saved best checkpoint at epoch 3 (val_macro_f1=0.8495)
+2026-12-22 11:49:14,521 | INFO | Epoch 04 | lr=0.001 | train_loss=0.2543 acc=0.8915 | val_loss=0.3486 acc=0.8504 f1=0.8502 auc=0.9359 | 3.1s
+2026-12-22 11:49:14,550 | INFO | Saved best checkpoint at epoch 4 (val_macro_f1=0.8502)
+2026-12-22 11:49:17,701 | INFO | Epoch 05 | lr=0.001 | train_loss=0.2156 acc=0.9121 | val_loss=0.3337 acc=0.8616 f1=0.8616 auc=0.9389 | 3.2s
+2026-12-22 11:49:17,725 | INFO | Saved best checkpoint at epoch 5 (val_macro_f1=0.8616)
+2026-12-22 11:49:20,896 | INFO | Epoch 06 | lr=0.001 | train_loss=0.1793 acc=0.9287 | val_loss=0.3838 acc=0.8584 f1=0.8576 auc=0.9413 | 3.2s
+2026-12-22 11:49:24,080 | INFO | Epoch 07 | lr=0.001 | train_loss=0.1469 acc=0.9398 | val_loss=0.3580 acc=0.8696 f1=0.8695 auc=0.9420 | 3.2s
+2026-12-22 11:49:24,107 | INFO | Saved best checkpoint at epoch 7 (val_macro_f1=0.8695)
+2026-12-22 11:49:27,260 | INFO | Epoch 08 | lr=0.001 | train_loss=0.1261 acc=0.9503 | val_loss=0.3697 acc=0.8656 f1=0.8656 auc=0.9427 | 3.2s
+2026-12-22 11:49:30,409 | INFO | Epoch 09 | lr=0.001 | train_loss=0.0992 acc=0.9618 | val_loss=0.3939 acc=0.8704 f1=0.8704 auc=0.9437 | 3.1s
+2026-12-22 11:49:30,430 | INFO | Saved best checkpoint at epoch 9 (val_macro_f1=0.8704)
+2026-12-22 11:49:33,605 | INFO | Epoch 10 | lr=0.001 | train_loss=0.0861 acc=0.9679 | val_loss=0.4319 acc=0.8664 f1=0.8662 auc=0.9437 | 3.2s
+2026-12-22 11:49:33,609 | INFO | Finished textcnn: best_epoch=9 val_acc=0.8704 val_macro_f1=0.8704 val_auc=0.9437 total=33.2s

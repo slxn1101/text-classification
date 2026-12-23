@@ -1,0 +1,79 @@
+seed: 42
+
+paths:
+  data_raw: data/raw
+  data_processed: data/processed
+  results: results
+  logs: results/logs
+  figures: results/figures
+  metrics: results/metrics
+  checkpoints: results/checkpoints
+
+data:
+  dataset: imdb
+  val_ratio: 0.1
+  max_vocab: 50000
+  min_freq: 2
+  max_len: 256
+
+baseline:
+  max_features: 100000
+  ngram_range: [1, 2]
+  min_df: 2
+  sublinear_tf: true
+  C_values: [0.1, 0.5, 1.0, 2.0, 4.0, 8.0]
+  max_iter: 1000
+
+deep:
+  embedding_dim: 128
+  batch_size: 64
+  epochs: 10
+  patience: 2
+  weight_decay: 0.0001
+  grad_clip: 1.0
+  scheduler_factor: 0.5
+  scheduler_patience: 1
+  textcnn:
+    lr: 0.001
+    dropout: 0.3
+    num_filters: 100
+    kernel_sizes: [2, 3, 4]
+  bilstm:
+    lr: 0.001
+    dropout: 0.5
+    hidden_dim: 128
+    num_layers: 1
+
+tuning:
+  textcnn_trials:
+    - name: textcnn_lr1e-3_do0.5_f128_k345
+      lr: 0.001
+      dropout: 0.5
+      num_filters: 128
+      kernel_sizes: [3, 4, 5]
+    - name: textcnn_lr5e-4_do0.5_f128_k345
+      lr: 0.0005
+      dropout: 0.5
+      num_filters: 128
+      kernel_sizes: [3, 4, 5]
+    - name: textcnn_lr1e-3_do0.3_f100_k234
+      lr: 0.001
+      dropout: 0.3
+      num_filters: 100
+      kernel_sizes: [2, 3, 4]
+  bilstm_trials:
+    - name: bilstm_lr1e-3_do0.3_h128
+      lr: 0.001
+      dropout: 0.3
+      hidden_dim: 128
+      num_layers: 1
+    - name: bilstm_lr5e-4_do0.3_h128
+      lr: 0.0005
+      dropout: 0.3
+      hidden_dim: 128
+      num_layers: 1
+    - name: bilstm_lr1e-3_do0.5_h128
+      lr: 0.001
+      dropout: 0.5
+      hidden_dim: 128
+      num_layers: 1

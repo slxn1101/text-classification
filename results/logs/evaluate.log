@@ -1,0 +1,5 @@
+2026-12-22 12:04:45,772 | INFO | Test baseline_lr: {'accuracy': 0.8954, 'macro_f1': 0.8954, 'roc_auc': 0.9605}
+2026-12-22 12:04:48,579 | INFO | Test textcnn: {'accuracy': 0.8692, 'macro_f1': 0.8692, 'roc_auc': 0.9433}
+2026-12-22 12:04:54,959 | INFO | Test bilstm: {'accuracy': 0.8551, 'macro_f1': 0.8549, 'roc_auc': 0.9337}
+2026-12-22 12:04:56,468 | INFO | Best model on test set: baseline_lr (macro_f1=0.8954)
+2026-12-22 12:04:56,468 | INFO | Evaluation finished in 18.5s

@@ -1,0 +1,10 @@
+{
+  "accuracy": 0.8968,
+  "macro_f1": 0.8967870529679243,
+  "precision_macro": 0.8969991983177479,
+  "recall_macro": 0.8968,
+  "roc_auc": 0.9605427200000001,
+  "train_accuracy": 0.9968,
+  "C": 8.0,
+  "fit_seconds": 0.99
+}

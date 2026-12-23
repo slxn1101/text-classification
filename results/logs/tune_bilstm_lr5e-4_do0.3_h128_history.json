@@ -1,0 +1,84 @@
+{
+  "experiment": "tune_bilstm_lr5e-4_do0.3_h128",
+  "model": "bilstm",
+  "seed": 42,
+  "device": "cuda",
+  "train_samples": 22500,
+  "val_samples": 2500,
+  "vocab_size": 32459,
+  "max_len": 256,
+  "best_epoch": 3,
+  "best_val_metrics": {
+    "accuracy": 0.846,
+    "macro_f1": 0.8459970185022783,
+    "precision_macro": 0.8460267963151067,
+    "recall_macro": 0.8460000000000001,
+    "roc_auc": 0.92374272
+  },
+  "epochs_ran": 5,
+  "early_stopped": true,
+  "total_seconds": 124.96,
+  "model_config": {
+    "lr": 0.0005,
+    "dropout": 0.3,
+    "hidden_dim": 128,
+    "num_layers": 1
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "lr": 0.0005,
+      "train_loss": 0.5125775094774034,
+      "train_accuracy": 0.7416,
+      "val_loss": 0.42403136291503907,
+      "val_accuracy": 0.8116,
+      "val_macro_f1": 0.8109640831758034,
+      "val_roc_auc": 0.89372672,
+      "seconds": 25.01
+    },
+    {
+      "epoch": 2,
+      "lr": 0.0005,
+      "train_loss": 0.3309640347533756,
+      "train_accuracy": 0.8587111111111111,
+      "val_loss": 0.3721038278579712,
+      "val_accuracy": 0.8452,
+      "val_macro_f1": 0.8451696532520374,
+      "val_roc_auc": 0.9165043199999999,
+      "seconds": 24.83
+    },
+    {
+      "epoch": 3,
+      "lr": 0.0005,
+      "train_loss": 0.25806809051301743,
+      "train_accuracy": 0.8938222222222222,
+      "val_loss": 0.3636149924278259,
+      "val_accuracy": 0.846,
+      "val_macro_f1": 0.8459970185022783,
+      "val_roc_auc": 0.92374272,
+      "seconds": 25.11
+    },
+    {
+      "epoch": 4,
+      "lr": 0.0005,
+      "train_loss": 0.20332398934364318,
+      "train_accuracy": 0.9204444444444444,
+      "val_loss": 0.3735828191757202,
+      "val_accuracy": 0.8452,
+      "val_macro_f1": 0.8450035637165118,
+      "val_roc_auc": 0.9265657599999999,
+      "seconds": 25.01
+    },
+    {
+      "epoch": 5,
+      "lr": 0.00025,
+      "train_loss": 0.16177001244492,
+      "train_accuracy": 0.9378666666666666,
+      "val_loss": 0.41121954345703127,
+      "val_accuracy": 0.844,
+      "val_macro_f1": 0.84375,
+      "val_roc_auc": 0.92752224,
+      "seconds": 24.92
+    }
+  ]
+}
