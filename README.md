@@ -2,7 +2,8 @@
 
 综合课程设计 II —— 自然语言处理方向（必做部分）  
 数据集：IMDB Movie Reviews（二分类情感分析）  
-模型：TF-IDF + Logistic Regression、TextCNN、BiLSTM
+模型：TF-IDF + Logistic Regression、TextCNN、BiLSTM  
+代码仓库：https://github.com/slxn1101/text-classification
 
 ## 项目简介
 
